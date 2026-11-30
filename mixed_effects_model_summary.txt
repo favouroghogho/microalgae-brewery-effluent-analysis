@@ -1,0 +1,132 @@
+Linear mixed model fit by REML. t-tests use Satterthwaite's method ['lmerModLmerTest']
+Formula: Optical_density_750nm ~ Species * Effluent_concentration_percent *      Day + (1 | Bottle_ID)
+   Data: microalgae_data
+
+REML criterion at convergence: -1815.9
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-3.2818 -0.4774 -0.0041  0.4829  2.3905 
+
+Random effects:
+ Groups    Name        Variance  Std.Dev.
+ Bottle_ID (Intercept) 3.357e-06 0.001832
+ Residual              8.533e-06 0.002921
+Number of obs: 336, groups:  Bottle_ID, 42
+
+Fixed effects:
+                                                                         Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)                                                             2.667e-02  1.991e-03  1.438e+02  13.395  < 2e-16 ***
+SpeciesMonoraphidium contortum                                         -5.667e-03  2.815e-03  1.438e+02  -2.013 0.046011 *  
+Effluent_concentration_percent5                                         1.167e-02  2.815e-03  1.438e+02   4.144 5.81e-05 ***
+Effluent_concentration_percent10                                       -6.667e-04  2.815e-03  1.438e+02  -0.237 0.813156    
+Effluent_concentration_percent25                                        2.000e-03  2.815e-03  1.438e+02   0.710 0.478623    
+Effluent_concentration_percent50                                        3.667e-03  2.815e-03  1.438e+02   1.302 0.194879    
+Effluent_concentration_percent75                                        6.000e-03  2.815e-03  1.438e+02   2.131 0.034780 *  
+Effluent_concentration_percent100                                       3.333e-03  2.815e-03  1.438e+02   1.184 0.238384    
+Day2                                                                    9.667e-03  2.385e-03  1.960e+02   4.053 7.29e-05 ***
+Day4                                                                    1.133e-02  2.385e-03  1.960e+02   4.752 3.89e-06 ***
+Day6                                                                    1.233e-02  2.385e-03  1.960e+02   5.171 5.72e-07 ***
+Day8                                                                    1.600e-02  2.385e-03  1.960e+02   6.708 2.06e-10 ***
+Day10                                                                   2.167e-02  2.385e-03  1.960e+02   9.084  < 2e-16 ***
+Day12                                                                   2.800e-02  2.385e-03  1.960e+02  11.740  < 2e-16 ***
+Day14                                                                   3.567e-02  2.385e-03  1.960e+02  14.954  < 2e-16 ***
+SpeciesMonoraphidium contortum:Effluent_concentration_percent5         -3.667e-03  3.982e-03  1.438e+02  -0.921 0.358644    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent10        -3.333e-03  3.982e-03  1.438e+02  -0.837 0.403879    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent25        -4.667e-03  3.982e-03  1.438e+02  -1.172 0.243113    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent50        -3.667e-03  3.982e-03  1.438e+02  -0.921 0.358644    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent75        -4.333e-03  3.982e-03  1.438e+02  -1.088 0.278267    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent100       -2.000e-03  3.982e-03  1.438e+02  -0.502 0.616218    
+SpeciesMonoraphidium contortum:Day2                                    -3.000e-03  3.373e-03  1.960e+02  -0.889 0.374867    
+SpeciesMonoraphidium contortum:Day4                                     1.100e-02  3.373e-03  1.960e+02   3.261 0.001308 ** 
+SpeciesMonoraphidium contortum:Day6                                     8.000e-03  3.373e-03  1.960e+02   2.372 0.018671 *  
+SpeciesMonoraphidium contortum:Day8                                     7.000e-03  3.373e-03  1.960e+02   2.075 0.039263 *  
+SpeciesMonoraphidium contortum:Day10                                    1.100e-02  3.373e-03  1.960e+02   3.261 0.001308 ** 
+SpeciesMonoraphidium contortum:Day12                                    1.233e-02  3.373e-03  1.960e+02   3.657 0.000328 ***
+SpeciesMonoraphidium contortum:Day14                                    8.667e-03  3.373e-03  1.960e+02   2.569 0.010929 *  
+Effluent_concentration_percent5:Day2                                   -1.100e-02  3.373e-03  1.960e+02  -3.261 0.001308 ** 
+Effluent_concentration_percent10:Day2                                  -3.333e-03  3.373e-03  1.960e+02  -0.988 0.324250    
+Effluent_concentration_percent25:Day2                                  -1.300e-02  3.373e-03  1.960e+02  -3.854 0.000157 ***
+Effluent_concentration_percent50:Day2                                  -9.333e-03  3.373e-03  1.960e+02  -2.767 0.006198 ** 
+Effluent_concentration_percent75:Day2                                  -1.133e-02  3.373e-03  1.960e+02  -3.360 0.000937 ***
+Effluent_concentration_percent100:Day2                                 -1.167e-02  3.373e-03  1.960e+02  -3.459 0.000665 ***
+Effluent_concentration_percent5:Day4                                    1.667e-03  3.373e-03  1.960e+02   0.494 0.621773    
+Effluent_concentration_percent10:Day4                                   4.000e-03  3.373e-03  1.960e+02   1.186 0.237099    
+Effluent_concentration_percent25:Day4                                  -2.667e-03  3.373e-03  1.960e+02  -0.791 0.430135    
+Effluent_concentration_percent50:Day4                                  -3.333e-03  3.373e-03  1.960e+02  -0.988 0.324250    
+Effluent_concentration_percent75:Day4                                  -6.667e-03  3.373e-03  1.960e+02  -1.976 0.049502 *  
+Effluent_concentration_percent100:Day4                                 -1.100e-02  3.373e-03  1.960e+02  -3.261 0.001308 ** 
+Effluent_concentration_percent5:Day6                                   -1.000e-02  3.373e-03  1.960e+02  -2.965 0.003405 ** 
+Effluent_concentration_percent10:Day6                                  -6.667e-03  3.373e-03  1.960e+02  -1.976 0.049502 *  
+Effluent_concentration_percent25:Day6                                  -1.100e-02  3.373e-03  1.960e+02  -3.261 0.001308 ** 
+Effluent_concentration_percent50:Day6                                  -8.333e-03  3.373e-03  1.960e+02  -2.471 0.014342 *  
+Effluent_concentration_percent75:Day6                                  -9.333e-03  3.373e-03  1.960e+02  -2.767 0.006198 ** 
+Effluent_concentration_percent100:Day6                                 -1.233e-02  3.373e-03  1.960e+02  -3.657 0.000328 ***
+Effluent_concentration_percent5:Day8                                   -1.133e-02  3.373e-03  1.960e+02  -3.360 0.000937 ***
+Effluent_concentration_percent10:Day8                                  -2.667e-03  3.373e-03  1.960e+02  -0.791 0.430135    
+Effluent_concentration_percent25:Day8                                  -8.000e-03  3.373e-03  1.960e+02  -2.372 0.018671 *  
+Effluent_concentration_percent50:Day8                                  -8.000e-03  3.373e-03  1.960e+02  -2.372 0.018671 *  
+Effluent_concentration_percent75:Day8                                  -9.667e-03  3.373e-03  1.960e+02  -2.866 0.004612 ** 
+Effluent_concentration_percent100:Day8                                 -1.467e-02  3.373e-03  1.960e+02  -4.348 2.20e-05 ***
+Effluent_concentration_percent5:Day10                                  -1.200e-02  3.373e-03  1.960e+02  -3.558 0.000469 ***
+Effluent_concentration_percent10:Day10                                 -8.667e-03  3.373e-03  1.960e+02  -2.569 0.010929 *  
+Effluent_concentration_percent25:Day10                                 -1.067e-02  3.373e-03  1.960e+02  -3.162 0.001814 ** 
+Effluent_concentration_percent50:Day10                                 -1.033e-02  3.373e-03  1.960e+02  -3.064 0.002495 ** 
+Effluent_concentration_percent75:Day10                                 -1.133e-02  3.373e-03  1.960e+02  -3.360 0.000937 ***
+Effluent_concentration_percent100:Day10                                -1.733e-02  3.373e-03  1.960e+02  -5.139 6.66e-07 ***
+Effluent_concentration_percent5:Day12                                  -1.033e-02  3.373e-03  1.960e+02  -3.064 0.002495 ** 
+Effluent_concentration_percent10:Day12                                 -1.000e-02  3.373e-03  1.960e+02  -2.965 0.003405 ** 
+Effluent_concentration_percent25:Day12                                 -8.667e-03  3.373e-03  1.960e+02  -2.569 0.010929 *  
+Effluent_concentration_percent50:Day12                                 -6.667e-03  3.373e-03  1.960e+02  -1.976 0.049502 *  
+Effluent_concentration_percent75:Day12                                 -2.333e-03  3.373e-03  1.960e+02  -0.692 0.489899    
+Effluent_concentration_percent100:Day12                                -9.000e-03  3.373e-03  1.960e+02  -2.668 0.008263 ** 
+Effluent_concentration_percent5:Day14                                  -1.300e-02  3.373e-03  1.960e+02  -3.854 0.000157 ***
+Effluent_concentration_percent10:Day14                                 -1.333e-02  3.373e-03  1.960e+02  -3.953 0.000108 ***
+Effluent_concentration_percent25:Day14                                 -1.067e-02  3.373e-03  1.960e+02  -3.162 0.001814 ** 
+Effluent_concentration_percent50:Day14                                 -9.667e-03  3.373e-03  1.960e+02  -2.866 0.004612 ** 
+Effluent_concentration_percent75:Day14                                 -1.100e-02  3.373e-03  1.960e+02  -3.261 0.001308 ** 
+Effluent_concentration_percent100:Day14                                -1.333e-02  3.373e-03  1.960e+02  -3.953 0.000108 ***
+SpeciesMonoraphidium contortum:Effluent_concentration_percent5:Day2     5.667e-03  4.770e-03  1.960e+02   1.188 0.236290    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent10:Day2    5.333e-03  4.770e-03  1.960e+02   1.118 0.264904    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent25:Day2    1.067e-02  4.770e-03  1.960e+02   2.236 0.026470 *  
+SpeciesMonoraphidium contortum:Effluent_concentration_percent50:Day2    7.667e-03  4.770e-03  1.960e+02   1.607 0.109614    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent75:Day2    8.000e-03  4.770e-03  1.960e+02   1.677 0.095115 .  
+SpeciesMonoraphidium contortum:Effluent_concentration_percent100:Day2   1.200e-02  4.770e-03  1.960e+02   2.516 0.012684 *  
+SpeciesMonoraphidium contortum:Effluent_concentration_percent5:Day4    -2.033e-02  4.770e-03  1.960e+02  -4.263 3.14e-05 ***
+SpeciesMonoraphidium contortum:Effluent_concentration_percent10:Day4   -2.067e-02  4.770e-03  1.960e+02  -4.333 2.35e-05 ***
+SpeciesMonoraphidium contortum:Effluent_concentration_percent25:Day4   -1.500e-02  4.770e-03  1.960e+02  -3.145 0.001922 ** 
+SpeciesMonoraphidium contortum:Effluent_concentration_percent50:Day4   -9.000e-03  4.770e-03  1.960e+02  -1.887 0.060673 .  
+SpeciesMonoraphidium contortum:Effluent_concentration_percent75:Day4   -1.033e-02  4.770e-03  1.960e+02  -2.166 0.031498 *  
+SpeciesMonoraphidium contortum:Effluent_concentration_percent100:Day4  -5.333e-03  4.770e-03  1.960e+02  -1.118 0.264904    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent5:Day6     1.617e-15  4.770e-03  1.960e+02   0.000 1.000000    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent10:Day6   -5.333e-03  4.770e-03  1.960e+02  -1.118 0.264904    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent25:Day6   -2.333e-03  4.770e-03  1.960e+02  -0.489 0.625278    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent50:Day6   -1.000e-03  4.770e-03  1.960e+02  -0.210 0.834167    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent75:Day6   -3.667e-03  4.770e-03  1.960e+02  -0.769 0.443011    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent100:Day6  -6.667e-04  4.770e-03  1.960e+02  -0.140 0.888994    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent5:Day8     5.000e-03  4.770e-03  1.960e+02   1.048 0.295840    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent10:Day8   -8.333e-03  4.770e-03  1.960e+02  -1.747 0.082206 .  
+SpeciesMonoraphidium contortum:Effluent_concentration_percent25:Day8   -1.000e-03  4.770e-03  1.960e+02  -0.210 0.834167    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent50:Day8   -3.000e-03  4.770e-03  1.960e+02  -0.629 0.530136    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent75:Day8   -2.333e-03  4.770e-03  1.960e+02  -0.489 0.625278    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent100:Day8   5.000e-03  4.770e-03  1.960e+02   1.048 0.295840    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent5:Day10   -3.333e-03  4.770e-03  1.960e+02  -0.699 0.485508    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent10:Day10  -1.267e-02  4.770e-03  1.960e+02  -2.655 0.008572 ** 
+SpeciesMonoraphidium contortum:Effluent_concentration_percent25:Day10  -1.067e-02  4.770e-03  1.960e+02  -2.236 0.026470 *  
+SpeciesMonoraphidium contortum:Effluent_concentration_percent50:Day10  -7.333e-03  4.770e-03  1.960e+02  -1.537 0.125820    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent75:Day10  -5.000e-03  4.770e-03  1.960e+02  -1.048 0.295840    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent100:Day10  2.333e-03  4.770e-03  1.960e+02   0.489 0.625278    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent5:Day12   -3.333e-04  4.770e-03  1.960e+02  -0.070 0.944361    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent10:Day12  -1.467e-02  4.770e-03  1.960e+02  -3.075 0.002408 ** 
+SpeciesMonoraphidium contortum:Effluent_concentration_percent25:Day12  -1.633e-02  4.770e-03  1.960e+02  -3.424 0.000751 ***
+SpeciesMonoraphidium contortum:Effluent_concentration_percent50:Day12  -1.200e-02  4.770e-03  1.960e+02  -2.516 0.012684 *  
+SpeciesMonoraphidium contortum:Effluent_concentration_percent75:Day12  -1.867e-02  4.770e-03  1.960e+02  -3.913 0.000126 ***
+SpeciesMonoraphidium contortum:Effluent_concentration_percent100:Day12 -8.000e-03  4.770e-03  1.960e+02  -1.677 0.095115 .  
+SpeciesMonoraphidium contortum:Effluent_concentration_percent5:Day14    3.667e-03  4.770e-03  1.960e+02   0.769 0.443011    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent10:Day14  -1.200e-02  4.770e-03  1.960e+02  -2.516 0.012684 *  
+SpeciesMonoraphidium contortum:Effluent_concentration_percent25:Day14  -1.333e-02  4.770e-03  1.960e+02  -2.795 0.005703 ** 
+SpeciesMonoraphidium contortum:Effluent_concentration_percent50:Day14  -7.667e-03  4.770e-03  1.960e+02  -1.607 0.109614    
+SpeciesMonoraphidium contortum:Effluent_concentration_percent75:Day14  -9.000e-03  4.770e-03  1.960e+02  -1.887 0.060673 .  
+SpeciesMonoraphidium contortum:Effluent_concentration_percent100:Day14  2.249e-15  4.770e-03  1.960e+02   0.000 1.000000    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
