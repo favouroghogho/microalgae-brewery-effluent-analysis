@@ -1,52 +1,49 @@
-Microalgae-Based Assessment of Brewery Effluent
+# Microalgae-Based Assessment of Brewery Effluent
 
-Project Overview
+## Project Overview
 
-This project analyses the growth responses of two microalgal species, Monoraphidium contortum and Dimorphococcus lunatus, exposed to different concentrations of brewery effluent.
+This project examines the growth responses of two microalgal species, *Monoraphidium contortum* and *Dimorphococcus lunatus*, exposed to different concentrations of brewery effluent.
 
-The study investigates how effluent concentration and exposure duration influence microalgal growth, using optical density measurements at 750 nm.
+The study evaluates changes in microalgal growth over a 14-day experimental period using optical density measurements at 750 nm.
 
-Research Objectives
+## Research Objectives
 
-* Examine the growth responses of both microalgal species across different effluent concentrations.
-* Assess changes in optical density over the experimental period.
-* Compare the responses of the two species.
-* Apply statistical methods to evaluate differences in growth responses.
+- Examine the growth responses of both species at different effluent concentrations.
+- Assess changes in optical density over time.
+- Compare the responses of the two microalgal species.
+- Apply statistical analysis to evaluate growth patterns and treatment effects.
 
-Experimental Design	
+## Experimental Design
 
-* Microalgal species: Monoraphidium contortum and Dimorphococcus lunatus
-* Effluent concentrations: 0%, 5%, 10%, 25%, 50%, 75% and 100%
-* Replicates: Three per treatment
-* Measurement period: Day 0 to Day 14
-* Measurement interval: Every two days
-* Response variable: Optical density at 750 nm
+- Two microalgal species
+- Seven effluent concentrations: 0%, 5%, 10%, 25%, 50%, 75%, and 100%
+- Three replicates per concentration for each species
+- Eight measurement days from Day 0 to Day 14
 
-Tools and Methods
+## Tools and Methods
 
-* R and RStudio
-* Data cleaning and organisation
-* Descriptive statistics
-* Data visualisation using ggplot2
-* Mixed-effects modelling
-* Analysis of variance (ANOVA)
-* Pairwise comparisons
+- R programming language
+- RStudio
+- Data cleaning and descriptive statistics
+- Data visualisation using ggplot2
+- Linear mixed-effects modelling
+- Analysis of variance (ANOVA)
+- Post-hoc comparisons and model diagnostics
 
+## Repository Contents
 
+- `Scripts/` â€“ R scripts for data inspection, import, descriptive statistics, visualisation, and statistical analysis.
+- `Figures/` â€“ Growth response visualisations.
+- `Documentation/` â€“ Research report and statistical analysis notes.
+- `Microalgae_Cleaned_Dataset.xlsx` â€“ Cleaned experimental dataset.
+- Statistical output files â€“ ANOVA results, estimated growth summaries, pairwise comparisons, and model summary.
 
-Project Structure
+## Research Background
 
-* Raw_Data/ – Original experimental data
-* Scripts/ – R scripts used for analysis
-* Outputs/ – Statistical results, tables and exported graphs
-* Figures/ – Research figures
-* Research_Documentation/ – Research notes and documentation
+This project builds on undergraduate research conducted at the University of Benin, Nigeria. The current repository documents a subsequent data analysis and visualisation workflow using R.
 
-Project Status
+## Author
 
-Statistical analysis and visualisation have been conducted in RStudio. Research interpretation and final reporting are being completed.
+Favour Oghogho
 
-Researcher
-
-Environmental Management and Toxicology graduate
-Research interests: Aquatic Ecotoxicology, wastewater treatment, environmental biotechnology, microalgae and environmental pollution management.
+Environmental Management and Toxicology
